@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do You Love Me?</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Question Screen -->
+        <div id="question-screen" class="card">
+            <h1 class="title">Miluješ ma?</h1>
+
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmo3c3l5b3ZGN6Nhhha.../giphy.gif" 
+                     alt="Cute bear" 
+                     class="cute-gif" 
+                     id="initial-gif">
+            </div>
+
+            <div class="buttons">
+                <button id="yes-btn" class="btn btn-yes">Ano</button>
+                <button id="no-btn" class="btn btn-no">Nie</button>
+            </div>
+        </div>
+
+        <!-- Success Screen -->
+        <div id="success-screen" class="card hidden">
+            <h1 class="success-message">JA SOM TO VEDEL! ❤️</h1>
+
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXN6NGkzbW9nkyc.../giphy.gif" 
+                     alt="Happy bear" 
+                     class="cute-gif">
+            </div>
+
+            <p class="sub-text">SPRÁVNE!</p>
+        </div>
+
+    </div>
+
+    <!-- Floating hearts container -->
+    <div id="hearts-container"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
